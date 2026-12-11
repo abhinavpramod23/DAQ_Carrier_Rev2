@@ -1,0 +1,107 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\pabhi\Documents\ZUURA_DAQ_Altium_PCB\Imported ZUURA_DAQ_Carrier_Rev1\ZUURA_DAQ_Carrier_Rev1.PcbDoc
+Date     : 11-12-2026
+Time     : 00:39:33
+
+Processing Rule : Clearance Constraint (Gap=0.3mm) (InNamedPolygon('F.Cu-GND') OR InNamedPolygon('In1.Cu-GND') OR InNamedPolygon('In2.Cu-5V_SYS') OR InNamedPolygon('B.Cu-GND')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.15mm) (InNetClass('POWER')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.15mm) (InNetClass('Default')),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C302-2(98.19mm,32.395mm) on F.Cu And Via (98.19mm,34.343mm) from F.Cu to B.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R417-2(7.74mm,45.895mm) on F.Cu And Pad C407-2(11.2mm,45.895mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C504-2(40.7mm,57.97mm) on F.Cu And Pad D504-1(42.937mm,57.863mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C506-2(40.7mm,49.92mm) on F.Cu And Pad D506-1(42.937mm,49.812mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C506-2(40.7mm,49.92mm) on F.Cu And Track (40.7mm,53.837mm)(42.937mm,53.837mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (40.7mm,46.797mm) from F.Cu to B.Cu And Pad C506-2(40.7mm,49.92mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C510-2(42.985mm,22.045mm) on F.Cu And Pad C511-2(46.495mm,22.045mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C705-2(68.23mm,32.435mm) on F.Cu And Pad C702-2(68.625mm,34.995mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C707-2(64.28mm,29.625mm) on F.Cu And Pad C704-2(64.675mm,32.185mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C704-2(64.675mm,32.185mm) on F.Cu And Via (64.675mm,36.147mm) from F.Cu to B.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C708-2(67.79mm,29.625mm) on F.Cu And Pad C705-2(68.23mm,32.435mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C707-2(64.28mm,29.625mm) on F.Cu And Pad C708-2(67.79mm,29.625mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C708-2(67.79mm,29.625mm) on F.Cu And Pad R704-2(71.35mm,27.315mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R202-2(63.21mm,22.045mm) on F.Cu And Pad C709-2(64.28mm,25.005mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net 3V3_DAQ Between Track (45.39mm,82.601mm)(45.39mm,83.46mm) on B.Cu And Pad C901-1(47.3mm,87.745mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (40.7mm,62.897mm) from F.Cu to B.Cu And Pad D503-1(42.937mm,61.888mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D509-1(42.937mm,37.737mm) on F.Cu And Pad D508-1(42.937mm,41.762mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (18.8mm,88.647mm) from F.Cu to B.Cu And Pad D601-3(22.862mm,86.688mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net FREQ4_IN Between Pad R514-1(35.302mm,57.75mm) on F.Cu And Pad J501-4(54.5mm,6.92mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net ENC1_B_IN Between Pad R517-1(35.302mm,45.675mm) on F.Cu And Pad J501-7(63.5mm,6.92mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_BUCK Between Pad U102-5(64.085mm,58.187mm) on F.Cu And Pad R105-1(65.87mm,59.595mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R417-2(7.74mm,45.895mm) on F.Cu And Via (8.033mm,43.547mm) from F.Cu to B.Cu 
+   Violation between Un-Routed Net Constraint: Net 3V3_DAQ Between Pad R701-2(71.35mm,29.625mm) on F.Cu And Pad U701-34(79.5mm,26.862mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net 5V_SYS Between Pad U102-2(62.605mm,59.187mm) on F.Cu And Pad U102-7(64.085mm,59.187mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net 5V_BUCK Between Pad U102-3(62.605mm,58.688mm) on F.Cu And Pad U102-5(64.085mm,58.187mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net 5V_EXT_PROT Between Pad U102-6(64.085mm,58.688mm) on F.Cu And Via (72.94mm,60.497mm) from F.Cu to B.Cu 
+   Violation between Un-Routed Net Constraint: Net 5V_SYS Between Pad U102-7(64.085mm,59.187mm) on F.Cu And Track (75.8mm,56.775mm)(78.359mm,59.334mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Track (2.692mm,20.9mm)(2.692mm,21.55mm) on F.Cu And Pad U401-12(2.7mm,15.05mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U401-21(8.425mm,20.25mm) on F.Cu And Via (12.405mm,21.143mm) from F.Cu to B.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U501-7(25.217mm,18.062mm) on F.Cu And Pad U502-7(33.467mm,18.062mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U502-11(39.193mm,20.013mm) on F.Cu And Pad U502-13(39.193mm,21.312mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U502-7(33.467mm,18.062mm) on F.Cu And Pad U502-9(39.193mm,18.712mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U701-11(82.5mm,21.138mm) on F.Cu And Pad U701-13(83.5mm,21.138mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U701-13(83.5mm,21.138mm) on F.Cu And Pad U701-15(84.5mm,21.138mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U701-15(84.5mm,21.138mm) on F.Cu And Pad U701-17(85.5mm,21.138mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U701-17(85.5mm,21.138mm) on F.Cu And Pad U701-19(86.5mm,21.138mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net AVDD_5V Between Pad U701-9(81.5mm,21.138mm) on F.Cu And Pad U701-30(81.5mm,26.862mm) on F.Cu 
+   Violation between Un-Routed Net Constraint: Net AVDD_5V Between Via (70.19mm,33.315mm) from F.Cu to B.Cu And Pad U701-30(81.5mm,26.862mm) on F.Cu 
+   Violation between Isolated copper: Split Plane  (GND) on In1.Cu. Dead copper detected. Copper area is : 0.067 sq. mm
+   Violation between Isolated copper: Split Plane  (GND) on In1.Cu. Dead copper detected. Copper area is : 0.068 sq. mm
+   Violation between Isolated copper: Split Plane  (GND) on In1.Cu. Dead copper detected. Copper area is : 0.103 sq. mm
+   Violation between Isolated copper: Split Plane  (GND) on In1.Cu. Dead copper detected. Copper area is : 0.103 sq. mm
+Rule Violations :42
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.25mm) (Max=2.5mm) (Preferred=0.6mm) (InNet('12V_RAW') OR InNet('12V_FUSED') OR InNet('12V_PROT') OR InNet('12V_FILT') OR InNet('5V_BUCK') OR InNet('5V_SYS') OR InNet('5V_EXT_RAW') OR InNet('5V_EXT_F') OR InNet('5V_EXT_PROT') OR InNet('BUCK_SW') OR InNet('3V3_DAQ') OR InNet('5V_SENS_A') OR InNet('5V_SENS_D') OR InNet('BP_5V') OR InNet('AVDD_5V') OR InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=0.254mm) (Preferred=0.254mm) (InComponent('JP601'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.15mm) (Max=10mm) (Preferred=0.2mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=6.5mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+   Violation between Net Antennae: Track (45.39mm,82.601mm)(45.39mm,83.46mm) on B.Cu 
+   Violation between Net Antennae: Via (72.94mm,60.497mm) from F.Cu to B.Cu 
+Rule Violations :2
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 44
+Waived Violations : 0
+Time Elapsed        : 00:00:01

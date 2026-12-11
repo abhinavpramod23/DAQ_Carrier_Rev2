@@ -1,0 +1,66 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\pabhi\Documents\ZUURA_DAQ_Altium_PCB\Imported ZUURA_DAQ_Carrier_Rev1\ZUURA_DAQ_Carrier_Rev2_6Layer_final.PcbDoc
+Date     : 11-12-2026
+Time     : 14:01:29
+
+Processing Rule : Clearance Constraint (Gap=0.15mm) (InNetClass('Default')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.3mm) (InNamedPolygon('F.Cu-GND') OR InNamedPolygon('In1.Cu-GND') OR InNamedPolygon('In2.Cu-5V_SYS') OR InNamedPolygon('B.Cu-GND')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.15mm) (InNetClass('POWER')),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.25mm) (Max=2.5mm) (Preferred=0.6mm) (InNet('12V_RAW') OR InNet('12V_FUSED') OR InNet('12V_PROT') OR InNet('12V_FILT') OR InNet('5V_BUCK') OR InNet('5V_SYS') OR InNet('5V_EXT_RAW') OR InNet('5V_EXT_F') OR InNet('5V_EXT_PROT') OR InNet('BUCK_SW') OR InNet('3V3_DAQ') OR InNet('5V_SENS_A') OR InNet('5V_SENS_D') OR InNet('BP_5V') OR InNet('AVDD_5V') OR InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=0.254mm) (Preferred=0.254mm) (InComponent('JP601'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.15mm) (Max=10mm) (Preferred=0.2mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (IsPad And InComponent('U101') And InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=6.5mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 0
+Waived Violations : 0
+Time Elapsed        : 00:00:01

@@ -1,0 +1,17 @@
+History/
+__Previews/
+Project Logs*/
+*.bak
+*.log
+*.lck
+*.tmp
+*.PcbDoc.Zip
+*.SchDoc.Zip
+
+Copy of *.PcbDoc
+*_Rev1.PcbDoc
+*_Rev2_6Layer.PcbDoc
+*_Rev1.drc
+*_Rev1.html
+*_Rev2_6Layer.drc
+*_Rev2_6Layer.html
